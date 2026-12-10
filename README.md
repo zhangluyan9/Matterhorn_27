@@ -1,6 +1,6 @@
 # Matterhorn
 
-Code and checkpoints for **Matterhorn: Masked TTFS Encoding** (AAAI-27).
+Code and checkpoints for **Matterhorn: Masked Time-to-First-Spike Encoding by Reassigning the Silent State for Sparse and Energy-Efficient Spiking Transformers** (AAAI-27).
 
 Matterhorn converts a W1A4 BERT-base QNN (1-bit weights, 4-bit activations) into a spiking
 transformer with masked time-to-first-spike (M-TTFS) encoding over T = 16 time steps.
@@ -21,7 +21,7 @@ M-TTFS assigns the silent (all-zero) spike train to the most frequent activation
 
 ## Checkpoints
 
-Download `matterhorn_weights.zip` from [Google Drive](GOOGLE_DRIVE_LINK) and unzip it in the
+Download `matterhorn_weights.zip` from [Google Drive](https://drive.google.com/file/d/1Z-yhhx4duf2G_WpIV9M7279NlwgQeLrZ/view?usp=drive_link) and unzip it in the
 repository root:
 
 ```
